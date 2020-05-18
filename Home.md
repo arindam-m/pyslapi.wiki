@@ -5,5 +5,5 @@ For forum discussions, please use this [BlenderArtists Community thread](https:/
 
 ## Sections
 
-### Installation
+### [Installation](Installation)
 ### Bug Report
