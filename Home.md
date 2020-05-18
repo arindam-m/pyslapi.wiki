@@ -6,4 +6,4 @@ For forum discussions, please use this [BlenderArtists Community thread](https:/
 ## Sections
 
 * ### [Installation](Installation)
-* ### Bug Report
+* ### [Bug Report](Bug-Report)
