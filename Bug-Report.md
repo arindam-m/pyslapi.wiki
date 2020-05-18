@@ -2,7 +2,8 @@
 
 Before reporting a bug or creating an issue, do the following:
 1. Avoid duplicates  
-look through the [issues section](https://github.com/arindam-m/pyslapi/issues) (make use of the search box and clear out "is:issue is:open" filter tags),  
+look through the [issues section](https://github.com/arindam-m/pyslapi/issues) (make use of the search box),  
+clear out "_is:issue is:open_" filter tags,  
 and make sure a similar bug is not reported by anyone else or already been fixed.
 2. You are using the latest version of the Importer  
 check it out from the [releases section](https://github.com/arindam-m/pyslapi/releases/latest), for your respective OS,  
