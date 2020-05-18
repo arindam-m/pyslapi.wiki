@@ -7,8 +7,6 @@ and make sure a similar bug is not reported by anyone else.
 2. You are using the latest version of the Importer  
 check it out from the [releases section](https://github.com/arindam-m/pyslapi/releases/latest), for your respective OS,  
 and up to what version of the SketchUp is supported.
-3. For a general query use a forum  
-visit this [BlenderArtists thread](https://blenderartists.org/t/external-program-blender-version-manager-for-2-8).
 
 
 ## How to report a bug
