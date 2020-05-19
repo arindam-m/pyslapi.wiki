@@ -15,5 +15,8 @@ and up to what version of the SketchUp is supported.
 ### To report a bug, always use this [issue template](https://github.com/arindam-m/pyslapi/issues/new?assignees=&labels=&template=bug_report.md&title=).
 
 Consider attaching (whichever is applicable)
-* An SKP file (less than 10 MB, keep your file size as low as possible), from wherein the issue can be replicated.
+* A zipped SKP file (less than 10 MB, keep your file size as low as possible), from wherein the issue can be replicated.
 * Screenshots (where an image would suffice for a particular bug).
+* Log report in either in .log or .txt format. A proper screenshot would also work.
+
+> PS: Bug(s) originating from any 3rd-party plug-ins/extension in SketchUp would find the lowest priority during triage.
