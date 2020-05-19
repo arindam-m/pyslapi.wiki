@@ -1,7 +1,7 @@
 # SketchUp-Blender Importer Wiki
 
 This wiki serves the purpose of documentation for this project.  
-For forum discussions, please use this [BlenderArtists Community thread](https://blenderartists.org/t/sketchup-importer-ported-for-blender-2-82a).
+For forum discussions, please use this [BlenderArtists Community thread](https://blenderartists.org/t/1223412).
 
 ## Sections
 
