@@ -19,4 +19,4 @@ Consider attaching (whichever is applicable)
 * Screenshots (where an image would suffice for a particular bug).
 * Log report in either in .log or .txt format. A proper screenshot would also work.
 
-> PS: Bug(s) originating from any 3rd-party plug-ins/extension in SketchUp would find the lowest priority during triage.
+> PS: Bug(s) originating from any 3rd-party plug-ins/extension within SketchUp would find the lowest priority during triage.
