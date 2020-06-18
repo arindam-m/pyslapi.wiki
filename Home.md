@@ -1,4 +1,4 @@
-# SketchUp-Blender Importer Documentation (Work-In-Progress)
+# SketchUp-Blender Importer Documentation [WIP]
 
 This wiki serves the purpose of documentation for this project.  
 For forum discussions, please use this [BlenderArtists Community thread](https://blenderartists.org/t/1223412).
